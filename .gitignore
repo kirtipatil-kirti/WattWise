@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python & GenAI
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & Environment Files (NEVER commit)
+.env
+*.env
+!.env.example
+!genai/.env.example
+
+# Archives & Datasets
+*.zip
+data/raw/*
+data/processed/*
