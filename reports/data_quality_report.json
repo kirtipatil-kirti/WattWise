@@ -1,0 +1,40 @@
+{
+    "schema_validation": {
+        "valid": true,
+        "missing_columns": [],
+        "columns_found": [
+            "timestamp",
+            "household_id",
+            "consumption_kwh",
+            "voltage",
+            "global_intensity",
+            "global_reactive_power",
+            "sub_metering_1",
+            "sub_metering_2",
+            "sub_metering_3"
+        ],
+        "row_count": 2075259
+    },
+    "cleaning_summary": {
+        "input_rows": 2075259,
+        "output_rows": 2075259,
+        "invalid_timestamps": 0,
+        "invalid_consumption_values": 25979,
+        "missing_household_ids": 0,
+        "negative_consumption_rows": 0,
+        "duplicate_rows_removed": 0,
+        "missing_consumption_values_before_fill": 25979,
+        "remaining_missing_values_filled_with_zero": 25807
+    },
+    "data_quality": {
+        "quality_score": 100.0,
+        "quality_status": "Good",
+        "completeness_ratio": 1.0,
+        "valid_consumption_ratio": 1.0
+    },
+    "outputs": [
+        "data/processed/cleaned_readings.csv",
+        "data/processed/hourly_consumption.csv",
+        "data/processed/daily_consumption.csv"
+    ]
+}
