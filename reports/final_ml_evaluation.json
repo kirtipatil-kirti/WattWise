@@ -1,0 +1,28 @@
+{
+    "project": "WattWise - AI Powered Energy Consumption Intelligence",
+    "regression": {
+        "best_model": "Random Forest",
+        "mae": 0.4061855866487083,
+        "rmse": 0.5670724641483881,
+        "r2_score": 0.4227886363414537
+    },
+    "classification": {
+        "best_model": "Random Forest",
+        "accuracy": 0.9980902777777778,
+        "precision": 0.972972972972973,
+        "recall": 0.5294117647058824,
+        "f1_score": 0.6857142857142857,
+        "pr_auc": 0.704282160326479
+    },
+    "clustering": {
+        "algorithm": "K-Means",
+        "number_of_clusters": 3,
+        "silhouette_score": 0.41603148590965267,
+        "number_of_households": 20,
+        "cluster_distribution": {
+            "Moderate Consumption": 11,
+            "Low Consumption": 7,
+            "High Consumption": 2
+        }
+    }
+}

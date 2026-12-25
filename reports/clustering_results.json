@@ -1,0 +1,11 @@
+{
+    "algorithm": "K-Means",
+    "number_of_clusters": 3,
+    "silhouette_score": 0.41603148590965267,
+    "number_of_households": 20,
+    "cluster_distribution": {
+        "Moderate Consumption": 11,
+        "Low Consumption": 7,
+        "High Consumption": 2
+    }
+}
